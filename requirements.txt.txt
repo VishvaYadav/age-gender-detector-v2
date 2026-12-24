@@ -1,0 +1,17 @@
+tensorflow>=2.15
+numpy
+pandas
+# OpenCV 4.x: version 5 removed the loaders used for the face detector and YOLO
+opencv-python-headless>=4.8,<5
+pillow
+matplotlib
+seaborn
+scikit-learn
+streamlit>=1.40
+# Task 5 (voice)
+librosa
+soundfile
+# Task 2 (sign language): India time zone on any computer
+tzdata
+# Live webcam video in Tasks 2 and 6 (optional: the app still runs without it)
+streamlit-webrtc

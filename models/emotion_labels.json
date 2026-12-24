@@ -1,0 +1,13 @@
+{
+  "img_size": 48,
+  "classes": [
+    "Angry",
+    "Disgust",
+    "Fear",
+    "Happy",
+    "Sad",
+    "Surprise",
+    "Neutral"
+  ],
+  "source": "Pretrained on FER-2013 by the DeepFace project (github.com/serengil/deepface, MIT licence). Replace with your own model from notebooks/02_emotion_fer2013.ipynb."
+}
